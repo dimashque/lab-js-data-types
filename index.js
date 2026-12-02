@@ -23,8 +23,8 @@ const part1 = "java";
 const part2 = "script";
 
 // Convert the last letter of part1 and part2 to uppercase and concatenate the strings
-newPart1 = part1.slice(0,3) + part1[part1.length -1].toUpperCase();
-newPart2 = part2.slice(0,5) + part2[part2.length -1].toUpperCase();
+const newPart1 = part1.slice(0,3) + part1[part1.length -1].toUpperCase();
+const newPart2 = part2.slice(0,5) + part2[part2.length -1].toUpperCase();
 
 // Print the cameLtaiL-formatted string
 console.log(newPart1 + newPart2 );
@@ -81,7 +81,7 @@ const expression4 = !(a && b);
 //true
 console.log(expression4)
 const expression5 = !a || !b;
-//reue
+//true
 console.log(expression5)
 const expression6 = !(a || b);
 //fasle
