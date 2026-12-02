@@ -49,9 +49,13 @@ console.log(tipAmount);
 *******************************************/
 
 // Generate a random integer between 1 and 10 (inclusive)
-
+//random() generates num between 0 and 1 , multiply by 10 => between 0 and 10
+let randomNum = Math.random() * 10;
+//floor() rounds down , added 1 to make it between 1 and 10
+randomNum = Math.floor(randomNum) + 1;
 
 // Print the generated random number
+console.log(randomNum)
 
 
 
