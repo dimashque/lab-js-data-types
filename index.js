@@ -23,11 +23,11 @@ const part1 = "java";
 const part2 = "script";
 
 // Convert the last letter of part1 and part2 to uppercase and concatenate the strings
-
+newPart1 = part1.slice(0,3) + part1[part1.length -1].toUpperCase();
+newPart2 = part2.slice(0,5) + part2[part2.length -1].toUpperCase();
 
 // Print the cameLtaiL-formatted string
-
-
+console.log(newPart1 + newPart2 );
 
 
 /*******************************************
@@ -36,9 +36,10 @@ const part2 = "script";
 const billTotal = 84;
 
 // Calculate the tip (15% of the bill total)
-
+const tipAmount =  (billTotal * 15) / 100;
 
 // Print out the tipAmount
+console.log(tipAmount);
 
 
 
