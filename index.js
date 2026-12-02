@@ -55,7 +55,7 @@ let randomNum = Math.random() * 10;
 randomNum = Math.floor(randomNum) + 1;
 
 // Print the generated random number
-console.log(randomNum)
+console.log(randomNum);
 
 
 
@@ -68,15 +68,24 @@ const b = false;
 
 // Try and guess the output of the below expressions first and write your answers down:
 const expression1 = a && b;
+//false
+console.log(expression1)
 
 const expression2 = a || b;
-
+//true
+console.log(expression2)
 const expression3 = !a && b;
-
+//false
+console.log(expression3)
 const expression4 = !(a && b);
-
+//true
+console.log(expression4)
 const expression5 = !a || !b;
-
+//reue
+console.log(expression5)
 const expression6 = !(a || b);
-
+//fasle
+console.log(expression6)
 const expression7 = a && a;
+//true
+console.log(expression7)
